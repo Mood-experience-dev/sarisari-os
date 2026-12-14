@@ -58,7 +58,7 @@ function getFriendlyAuthMessage(error) {
     error?.code === "auth/network-request-failed" ||
     String(error?.message || "").includes("auth/network-request-failed")
   ) {
-    return "No internet connection/Unstable connection";
+    return "Check your internet connection!";
   }
 
   switch (error?.code) {
